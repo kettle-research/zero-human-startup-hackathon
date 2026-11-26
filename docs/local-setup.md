@@ -37,6 +37,6 @@ temp folder), Google Chrome, Playwright's cached browsers.
 
 ## Accounts and cloud resources (not local)
 
-GitHub repo `drewrey/zero-human-startup-hackathon`; Kylon workspace "Circling Vultures" (4 agents,
+GitHub repo `kettle-research/zero-human-startup-hackathon`; Kylon workspace "Circling Vultures" (4 agents,
 4 rooms, 4 skills, 2 apps); BAND agents (Atlas, Scout, Spec, Comp, Forge, Pipeline) and the
 "Flipwise Ops" room; InstaCloud project + Postgres; Apify token; Querit, Prelint, Tenki, AdaL accounts.
